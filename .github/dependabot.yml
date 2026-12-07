@@ -4,7 +4,7 @@ updates:
     directory: /
     schedule:
       interval: weekly
-      day: monday
+      day: thursday
       timezone: Asia/Seoul
     open-pull-requests-limit: 3
     groups:
@@ -57,7 +57,7 @@ updates:
     directory: /android
     schedule:
       interval: weekly
-      day: monday
+      day: tuesday
       timezone: Asia/Seoul
     open-pull-requests-limit: 2
     ignore:
@@ -117,7 +117,7 @@ updates:
     directory: /
     schedule:
       interval: weekly
-      day: monday
+      day: wednesday
       timezone: Asia/Seoul
     open-pull-requests-limit: 2
     groups:
