@@ -1,3 +1,15 @@
 [[IgnoredVulns]]
 id = "GHSA-8474-xrp6-wh69"
 reason = "activesupport@7.2.4 via the Gemfile and cocoapods-core@1.17.0 has no compatible patch as of 2026-11-19: the advisory covers < 8.0.5.2 and >= 8.1.0.beta1, < 8.1.4.1, with fixes only in 8.0.5.2 and 8.1.4.1, and 7.2.4 is the last 7.2 release. cocoapods-core 1.17.0, the newest release, requires activesupport >= 5.0, < 8. High severity, DoS through safe_constantize. No .rb file in cocoapods 1.17.0, cocoapods-core 1.17.0, xcodeproj 1.28.1, cocoapods-downloader 2.1, cocoapods-trunk 1.6.0 or cocoapods-plugins 1.0.0 calls constantize or safe_constantize (grep over vendor/bundle); inside activesupport 7.2.4 the only non-test callers (delegation.rb, rescuable.rb) pass constant names defined in code. Reached only by the CocoaPods tooling at pod install time, not shipped app code. Approved on 2026-11-19. Re-evaluate when cocoapods-core accepts activesupport 8."
+
+[[IgnoredVulns]]
+id = "GHSA-2xp8-p559-r942"
+reason = "css-what@6.2.2 via react-native-svg@15.16 -> css-select@5 has no compatible patch as of 2026-12-20: the advisories cover css-what < 8.1.0 and the fix is css-what 8.1.0, which is ESM-only, while css-select 5 loads css-what with require, and react-native-svg 15.16.2, the newest release, still depends on css-select ^5.1.0. Medium severity, stack exhaustion on deeply nested selectors and re-emitted raw delimiters. The app imports only the react-native-svg main entry, which does not import react-native-svg/css, so css-select and css-what are not in the app bundle. Approved on 2026-12-20. Re-evaluate when react-native-svg accepts css-what 8 or the app starts using react-native-svg/css."
+
+[[IgnoredVulns]]
+id = "GHSA-4x64-245j-54h4"
+reason = "css-what@6.2.2 via react-native-svg@15.16 -> css-select@5 has no compatible patch as of 2026-12-20: the advisories cover css-what < 8.1.0 and the fix is css-what 8.1.0, which is ESM-only, while css-select 5 loads css-what with require, and react-native-svg 15.16.2, the newest release, still depends on css-select ^5.1.0. Medium severity, stack exhaustion on deeply nested selectors and re-emitted raw delimiters. The app imports only the react-native-svg main entry, which does not import react-native-svg/css, so css-select and css-what are not in the app bundle. Approved on 2026-12-20. Re-evaluate when react-native-svg accepts css-what 8 or the app starts using react-native-svg/css."
+
+[[IgnoredVulns]]
+id = "GHSA-9j36-46c5-8qff"
+reason = "css-what@6.2.2 via react-native-svg@15.16 -> css-select@5 has no compatible patch as of 2026-12-20: the advisories cover css-what < 8.1.0 and the fix is css-what 8.1.0, which is ESM-only, while css-select 5 loads css-what with require, and react-native-svg 15.16.2, the newest release, still depends on css-select ^5.1.0. Medium severity, stack exhaustion on deeply nested selectors and re-emitted raw delimiters. The app imports only the react-native-svg main entry, which does not import react-native-svg/css, so css-select and css-what are not in the app bundle. Approved on 2026-12-20. Re-evaluate when react-native-svg accepts css-what 8 or the app starts using react-native-svg/css."
