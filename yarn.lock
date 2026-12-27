@@ -4157,25 +4157,25 @@ fast-levenshtein@^2.0.6:
   resolved "https://registry.yarnpkg.com/fast-levenshtein/-/fast-levenshtein-2.0.6.tgz#3d8a5c66883a16a30ca8643e851f19baa7797917"
   integrity sha512-DCXu6Ifhqcks7TZKY3Hxp3y6qphY5SJZmrWMDrKcERSOXWQdMhU9Ig/PYrzyw/ul9jOIyh0N4M0tbC5hodg8dw==
 
-fast-xml-builder@^1.3.2:
-  version "1.3.2"
-  resolved "https://registry.yarnpkg.com/fast-xml-builder/-/fast-xml-builder-1.3.2.tgz#08837335066983b7659f342ce1559869c068192e"
-  integrity sha512-OX91VSlShLPDgRZV7tk/YQ4l8tT75QziF5Ixg8g4PFbCVPjuTWwN+yQfAxLJ0dufJpprdOd6HlM74Jhd39TcBQ==
+fast-xml-builder@^1.3.4:
+  version "1.3.4"
+  resolved "https://registry.yarnpkg.com/fast-xml-builder/-/fast-xml-builder-1.3.4.tgz#4b10b75291015ac82667c710e78380ea1affc495"
+  integrity sha512-BKUAe8H4sxOXpBILAojILqaAyQnqHvBRajhRAO+in9Qojq/4Moq4X3r8e29XcU+0rbyohDkflx7K4QZHtB9gpg==
   dependencies:
     path-expression-matcher "^1.6.2"
     xml-naming "^0.3.0"
 
-fast-xml-parser@^5.10.1, fast-xml-parser@^5.3.6:
-  version "5.12.1"
-  resolved "https://registry.yarnpkg.com/fast-xml-parser/-/fast-xml-parser-5.12.1.tgz#a0f3ebed7a1107db9456c0dd0ed233cbc00ae709"
-  integrity sha512-wR8dO/fx+z8C5exuem1e7BKOWvjsuzvjS/tvA/Xu3Z1zQqJGcXrPzXbcAiaMgp2KjreEROcTkmnnisrcmJ2hYQ==
+fast-xml-parser@^5.12.2, fast-xml-parser@^5.3.6:
+  version "5.12.2"
+  resolved "https://registry.yarnpkg.com/fast-xml-parser/-/fast-xml-parser-5.12.2.tgz#530b0e1aed48cbfcac47856fd744b9bf3eb63adc"
+  integrity sha512-41m7UgssYJpDLS/25I6IS+4ESRp3Qc4MJUKhTKM/nRw9mBvSvu+/VkwAFW7rSrpMNF9ZrEZC3zcZMf7wsgd65Q==
   dependencies:
     "@nodable/entities" "^3.1.0"
-    fast-xml-builder "^1.3.2"
-    is-unsafe "^2.0.3"
+    fast-xml-builder "^1.3.4"
+    is-unsafe "^2.0.4"
     path-expression-matcher "^1.6.2"
     strnum "^2.5.1"
-    xml-naming "^0.3.0"
+    xml-naming "^0.3.1"
 
 fastq@^1.6.0:
   version "1.20.5"
@@ -4839,10 +4839,10 @@ is-unicode-supported@^0.1.0:
   resolved "https://registry.yarnpkg.com/is-unicode-supported/-/is-unicode-supported-0.1.0.tgz#3f26c76a809593b52bfa2ecb5710ed2779b522a7"
   integrity sha512-knxG2q4UC3u8stRGyAVJCOdxFmv5DZiRcdlIaAQXAbSfJya+OhopNotLQrstBhququ4ZpuKbDc/8S6mgXgPFPw==
 
-is-unsafe@^2.0.3:
-  version "2.0.3"
-  resolved "https://registry.yarnpkg.com/is-unsafe/-/is-unsafe-2.0.3.tgz#c8bc72c9d354dc9483dab9c26ff69bf5ec68d7b0"
-  integrity sha512-ZBllczCCO267vgdFb6Tq3pv+LhHaCiGMdr+ZsuL+OopruAg7S+3ZDs1vD0RPC0uSrkjzbraxaGjtX1YBxjPeFQ==
+is-unsafe@^2.0.4:
+  version "2.0.4"
+  resolved "https://registry.yarnpkg.com/is-unsafe/-/is-unsafe-2.0.4.tgz#19bd2daa13037db0692e7a922161c31930d88aaf"
+  integrity sha512-H9vAIRrT2wGRwuNu3aj9L7RbsMfNT5tFa0UdnXs+hEedXa6Ai8WiXlqdeRsp6KMrH111S+NwyBlYEwDpSgXhlQ==
 
 is-weakmap@^2.0.2:
   version "2.0.2"
@@ -6394,10 +6394,10 @@ react-native-permissions@^5.7.1:
   resolved "https://registry.yarnpkg.com/react-native-permissions/-/react-native-permissions-5.7.1.tgz#ba42a4de3b43153f0efc89959569ec07583f2a44"
   integrity sha512-iZA5tnoztqelQrjB/PCnu6WbmdJbY7Li6bofhubQMBgxVzKT84bmhP6MgfJkFol67VFlYRsWby77xK1Qtrdecg==
 
-react-native-reanimated@^4.8.0:
-  version "4.8.1"
-  resolved "https://registry.yarnpkg.com/react-native-reanimated/-/react-native-reanimated-4.8.1.tgz#cf4ad0da9235a07b673ba1d5239a730e3f5850e9"
-  integrity sha512-QIyIixleMgdbM7+ZuEUlh6YPmfkszFxJ5TN14jXVNoqI6U5tgdH2AirTldnaMvYO/DUTLoySSL7FYxuFAPqElA==
+react-native-reanimated@^4.9.0:
+  version "4.9.0"
+  resolved "https://registry.yarnpkg.com/react-native-reanimated/-/react-native-reanimated-4.9.0.tgz#9e179ac52770f82a19e98c6c891342a61305fb55"
+  integrity sha512-QNmyzgkddZ8P5ZUzZ9OmAdbBMJunM1ifjudB8jSCjEOAnMWevYEDkXF7KLi6Whf3BF1gZGpsbWSd/8ovZEUNbQ==
   dependencies:
     react-native-is-edge-to-edge "^1.3.1"
     semver "^7.7.3"
@@ -6429,10 +6429,10 @@ react-native-svg@^15.16.1:
     css-select "^5.1.0"
     css-tree "^1.1.3"
 
-react-native-worklets@^0.14.0:
-  version "0.14.2"
-  resolved "https://registry.yarnpkg.com/react-native-worklets/-/react-native-worklets-0.14.2.tgz#e19b16ded99327969a6c3e8b663f17600432866e"
-  integrity sha512-BQql/FhHiL0SsbwGd9y2lU0uk5ijDiGWcyIxSCAjVgWigRY5vHIPe5QHDN6BYiS4uu9rEk8BJahVUDBZrW4Bsw==
+react-native-worklets@^0.15.0:
+  version "0.15.0"
+  resolved "https://registry.yarnpkg.com/react-native-worklets/-/react-native-worklets-0.15.0.tgz#efe192880ba5cc0dd68a84ad75d2ca5f27434540"
+  integrity sha512-W8u+AdBfdnOUp1aTtErS8WYL9hB9Af/YFadAu0vI5L26pQ4xBRKiRl7kMSGGRVos5doRNZdIBLU0pd+MT16HSQ==
   dependencies:
     "@babel/generator" "^7.27.1"
     "@babel/plugin-transform-arrow-functions" "^7.27.1"
@@ -7121,10 +7121,10 @@ test-exclude@^6.0.0, test-exclude@^7.0.1, test-exclude@^7.0.2:
     glob "^10.4.1"
     minimatch "^10.2.2"
 
-test-renderer@^1.3.3:
-  version "1.3.3"
-  resolved "https://registry.yarnpkg.com/test-renderer/-/test-renderer-1.3.3.tgz#fab65b24f61041836354a0ba12dac4c6d28bca0e"
-  integrity sha512-iQeneUQbkrebpBvJotJMhPKYuRyxyTm1m5iMPSfeimlNgiS3rG4F3xRKSHyXmcw7BjNjGMZmB8SY5V3bnw00pw==
+test-renderer@^1.3.4:
+  version "1.3.4"
+  resolved "https://registry.yarnpkg.com/test-renderer/-/test-renderer-1.3.4.tgz#a488594f7e62a3916d0cd033bd9609015e3139ff"
+  integrity sha512-qUBJBgDZE/BjppGju52qBHZwuhPtjrz7zWYAb7r3I67rQPg7mjBOi3ZKbLGD1W+ih2rjNZ6rmg0UbXeUDpTphQ==
   dependencies:
     "@types/react-reconciler" "~0.34.1"
     react-reconciler "~0.34.0"
@@ -7505,7 +7505,7 @@ ws@^7, ws@^7.5.10:
   resolved "https://registry.yarnpkg.com/ws/-/ws-7.5.16.tgz#f5a7705cb547fe20c6a12c4f541e01f26550947b"
   integrity sha512-8CbXTtQSYrAg8TnuSFQ6ZDRN/hNd5hgzFIaB5M+qintUkMQdDJZ0tfKFUP7J4ZMpv4QKhSohzr+DJvxOJx75PQ==
 
-xml-naming@^0.3.0:
+xml-naming@^0.3.0, xml-naming@^0.3.1:
   version "0.3.1"
   resolved "https://registry.yarnpkg.com/xml-naming/-/xml-naming-0.3.1.tgz#e6efc5a78844b95bad49132bd5d8a7d1e639e51a"
   integrity sha512-EJ9yNAfjrIz2z7chbVlj4CD3HkPxXNPD6U6LzhKEfIFlRmEHtl7CN6C0qdPGL4hplTuj2wePPgIZN8aklE/2Og==
