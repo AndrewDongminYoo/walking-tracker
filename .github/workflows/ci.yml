@@ -26,6 +26,8 @@ jobs:
       - run: npm exec --yes --package=yarn@1.22.22 -- yarn install --frozen-lockfile
       - run: npm exec --yes --package=yarn@1.22.22 -- yarn lint
       - run: npm exec --yes --package=yarn@1.22.22 -- yarn test --ci --runInBand
+      # assembleDebug does not bundle the JavaScript, so a Babel or Metro mismatch passes every other step.
+      - run: npm exec --yes --package=yarn@1.22.22 -- yarn react-native bundle --platform android --dev false --entry-file index.js --bundle-output "$RUNNER_TEMP/index.android.bundle"
 
   # Native modules such as react-native-reanimated check their peers only in a native build.
   android:
